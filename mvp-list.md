@@ -6,6 +6,7 @@ pxl-On is an image sharing social media site inspired by 500px and Instagram. Us
 ### 2. A production README
 ### 3. Hosting on Heroku
 ### 4. Post Pictures
+  * users can upload pictures which will be stored using AWS.
 ### 5. Follows
 ### 6. Home Feed
 ### 7. Profile Page
