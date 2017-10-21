@@ -1,5 +1,8 @@
 # Routes
 
+## HTML Route
+- GET / StaticPagesController#root
+
 ## Frontend Routes
 - / - splash page when not logged in
 - / - homepage, shows feed when logged in
