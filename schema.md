@@ -2,14 +2,19 @@
 
 ## CORE SCHEMAS
 
-users: {
+### `users`
+
+column name | data type | details
+---|---|---
+username | string | not null
+
   username: string
   email: string
   password_digest: string
   profile_image: int (foreign key)
-}
 
-photos: {
+
+### `photos`
   title: string
   description: text
   image_link: string
@@ -22,7 +27,7 @@ follows: {
 }
 
 
-# POTENTIAL OTHERS
+## BONUS SCHEMAS
 
 comments: {
   photo/user_id: int (foreign key) (polymorphic association)
