@@ -24,7 +24,6 @@
   * GET /api/photos
   * GET /api/photos/:id
   * POST /api/photos
-  * POST /api/photos/:id
   * PATCH /api/photos/:id
   * UPDATE /api/photos/:id
   * FAVORITE /api/photos/:id/favorite
