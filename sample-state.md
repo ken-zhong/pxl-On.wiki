@@ -1,6 +1,6 @@
 # Sample State
 
-`{
+{
   entities: {
     users: {
       14: {
@@ -127,4 +127,4 @@
       id: 43
     ],
   }
-}`
+}
