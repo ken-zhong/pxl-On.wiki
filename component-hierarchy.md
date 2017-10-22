@@ -1,27 +1,42 @@
 # React Component Hierarchy
 
 ## General
-- Root
-  - App
-    - Navbar
-    - Mainpage (all components here)
-    - Footer
+- `Root`
+  - `App`
+    - `Navbar`
+    - `Mainpage` (all components here)
+    - `Footer`
 
 
 ### Navbar
-- Navbar
+- `Navbar`
   - Components:
+    - `NavSessionContainer` + `NavSession`
+      -State: session
 
-### Maingpage
+### Users
 
-- Dashboard / Landing page
-  - Photo Scroll
+- `Home`
+  - Route: `/`
+  - Photo Scroll Component
     - photo item
-  - User dashboard section
+  - Components
+    - `PhotoScrollxContainer` + `PhotoScroll`
+- `UserProfileContainer` + `UserProfile`
 
-### Session 
-- SessionFormContainer + SessionForm
-  - Route: /#/login and  /#/signup
+### Photos
+- `PhotoScrollxContainer` + `PhotoScroll`
+  - Route:
 
+- Photos
+  - Route: /#/photos/pho
 
+### Session
+- `SessionFormContainer` + `SessionForm`
+  - Route: `/#/login` and  `/#/signup`
+  - State: `errors.login`
 Note: One component reused for both login and signin
+
+### About
+- `About`
+  - Route: `/#/about`
