@@ -19,6 +19,8 @@ pxl-On is an image sharing social media site inspired by 500px and Instagram. Us
   * Profile page will show user's uploaded photos 
   * Followers and followees will show up on each user's profile page 
 ### 8. Mobile Responsiveness
+  * Will be at least viewable on a mobile device
+  * BONUS: upload from mobile device
 #### - Bonus: Search 
 #### - Bonus: Infinite scroll
 #### - Bonus: Tags
