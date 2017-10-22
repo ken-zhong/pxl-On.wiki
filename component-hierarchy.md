@@ -7,35 +7,45 @@
     - `Mainpage` (all components here)
     - `Footer`
 
-
 ### Navbar
 - `Navbar`
   - Components:
     - `NavSessionContainer` + `NavSession`
-      -State: session
+      -State: `session`
 
 ### Users
 
 - `Home`
   - Route: `/`
-  - Photo Scroll Component
-    - photo item
+  - State: `session`
   - Components
+    - `Masthead`
     - `PhotoScrollxContainer` + `PhotoScroll`
 - `UserProfileContainer` + `UserProfile`
+  - Route: `/:username`
+  - State: `session` + `user`
+  - Components
+    - `UserProfile`
+    - `Masthead`
+    - `PhotoScrollxContainer` + `PhotoScroll`
 
 ### Photos
-- `PhotoScrollxContainer` + `PhotoScroll`
-  - Route:
+- `PhotoScrollContainer` + `PhotoScroll`
+  - State: `photos`
+- `PhotoItemContainer` + `PhotoItem`
+  - State: `photos`
+  - Route: `/#/photos/pho`
 
-- Photos
-  - Route: /#/photos/pho
+### Masthead
+  - `Masthead`
+    - State: `session` + `users`
 
 ### Session
 - `SessionFormContainer` + `SessionForm`
   - Route: `/#/login` and  `/#/signup`
   - State: `errors.login`
-Note: One component reused for both login and signin
+
+**Note**: One component reused for both login and signin
 
 ### About
 - `About`
