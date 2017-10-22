@@ -5,13 +5,12 @@
 
 ## Frontend Routes
 - / - splash page when not logged in
-- / - homepage, shows feed when logged in
+- / - homepage, shows photo index feed when logged in
 - /about - page showing information about the app
 - /login
 - /signup
 - /:username - profile page for users
 - /profile - current user's profile page
-- /photos - index page featuring 'popular photos' scroll
 - /photos/:id - show page for individual photos
 
 ####  TBD routes
