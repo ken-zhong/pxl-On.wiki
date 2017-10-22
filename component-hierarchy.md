@@ -20,7 +20,7 @@
   - State: `session`
   - Components
     - `Masthead`
-    - `PhotoScrollxContainer` + `PhotoScroll`
+    - `PhotoScrollContainer` + `PhotoScroll`
 - `UserProfileContainer` + `UserProfile`
   - Route: `/:username`
   - State: `session` + `user`
