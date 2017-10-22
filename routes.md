@@ -31,7 +31,7 @@
   * UPDATE /api/photos/:id
   * POST /api/photos/:id/favorite
   * DELETE /api/photos/:id/unfavorite
-*session
+* session
   * CREATE /session
   * DESTROY /session/:id
 
