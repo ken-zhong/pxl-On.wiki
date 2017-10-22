@@ -21,17 +21,19 @@
 * users
   * GET /api/users
   * POST /api/users - sign up
-  * FOLLOW /api/users/:id/follow
-  * UNFOLLOW /api/users/:id/unfollow
+  * POST /api/users/:id/follow
+  * DELETE /api/users/:id/unfollow
 * photos
   * GET /api/photos
   * GET /api/photos/:id
   * POST /api/photos
   * PATCH /api/photos/:id
   * UPDATE /api/photos/:id
-  * FAVORITE /api/photos/:id/favorite
-  * UNFAVORITE /api/photos/:id/unfavorite
-
+  * POST /api/photos/:id/favorite
+  * DELETE /api/photos/:id/unfavorite
+*session
+  * CREATE /session
+  * DESTROY /session/:id
 
 #### alternately, without the custom routes:
 * follows
