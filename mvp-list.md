@@ -8,10 +8,18 @@ pxl-On is an image sharing social media site inspired by 500px and Instagram. Us
 ### 4. Post Pictures
   * users can upload pictures which will be stored using AWS.
 ### 5. Follows
+  * users can follow and unfollow each other 
+  * Followers and followees will show up on each user's profile page 
 ### 6. Home Feed
+  * 
 ### 7. Profile Page
-### - Bonus: Mobile Responsiveness
-### - Bonus: Tags
-### - Bonus: Favorites
-### - Bonus: Discover
-### - Bonus: Notifications
+  * Users can have a profile picture
+  * Profile page will show user's uploaded photos 
+  * Followers and followees will show up on each user's profile page 
+#### - Bonus: Mobile Responsiveness
+#### - Bonus: Search 
+#### - Bonus: Infinite scroll
+#### - Bonus: Tags
+#### - Bonus: Favorites
+#### - Bonus: Discover
+#### - Bonus: Notifications
