@@ -5,7 +5,7 @@
 
 ## Frontend Routes
 - / - splash page when not logged in
-- / - homepage, shows photo index feed when logged in
+- /home - homepage, shows photo index feed when logged in
 - /about - page showing information about the app
 - /login
 - /signup
