@@ -2,7 +2,7 @@ Welcome to the pxl-On wiki!
 
 # pxl-On Project Proposal
 
-[pxl-On on Heroku (not active yet)](#)
+[pxl-On on Heroku (not active yet)](pxl-on.herokuapp.com/)
 
 - [Component Hierarchy](https://github.com/ken-zhong/pxl-On/wiki/component-hierarchy)
 - [MVP list](https://github.com/ken-zhong/pxl-On/wiki/mvp-list)
